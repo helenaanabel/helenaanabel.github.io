@@ -21,8 +21,9 @@ nav {
   background: #1f3a5f;
 }
 
+nav { justify-content: center; }
 nav a { color: #ffffff; text-decoration: none; }
-nav a.name { font-weight: bold; margin-right: auto; }
+nav a.name { font-weight: bold; margin-right: 0; }
 nav a.active { text-decoration: underline; text-underline-offset: 6px; }
 
 /* keep everything except the top banner in a centered column */
