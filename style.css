@@ -1,60 +1,37 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
-
-* { box-sizing: border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600&display=swap');
 
 body {
   margin: 0;
-  /* side padding keeps content centered while bars span the screen */
-  padding: 0 max(24px, calc((100% - 960px) / 2)) 80px;
-  font-family: Inter, system-ui, sans-serif;
-  font-size: 17px;
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  font-size: 18px;
   line-height: 1.7;
-  background: #ffffff;
-  color: #475569;
+  background: #fdf8f1;
+  color: #3d342c;
 }
 
-h1, h2, nav {
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding-left: calc(50vw - 50%);
-  padding-right: calc(50vw - 50%);
+h1, h2, h3 { font-family: Lora, Georgia, serif; font-weight: 600; }
+
+h1, nav {
+  margin: 0;
+  background: #f3e7d7;
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
-h1 {
-  margin-top: 0;
-  margin-bottom: 0;
-  padding-top: 72px;
-  padding-bottom: 20px;
-  background: #0f172a;
-  color: #ffffff;
-  font-size: 3rem;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-}
+h1 { padding-top: 16px; padding-bottom: 4px; font-size: 1.6rem; color: #3d342c; }
 
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  padding-bottom: 20px;
-  margin-bottom: 56px;
-  background: #0f172a;
+  gap: 28px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #b8603f;
 }
 
-nav a {
-  color: #cbd5e1;
-  text-decoration: none;
-  font-size: 0.95rem;
-  font-weight: 500;
-  padding: 6px 16px;
-  border-radius: 999px;
-}
+nav a { color: #6b5a4b; text-decoration: none; font-weight: 600; }
+nav a:hover, nav a.active { color: #b8603f; }
 
-nav a:hover { background: #1e293b; color: #ffffff; }
-nav a.active { background: #ffffff; color: #0f172a; }
-
-h2 { color: #0f172a; font-size: 1.6rem; letter-spacing: -0.02em; }
-p, li { max-width: 70ch; }
-a { color: #2563eb; }
-img { max-width: 100%; border-radius: 12px; }
-html { overflow-x: clip; }
+h2, h3, p, ul, ol { margin-left: 5%; margin-right: 5%; }
+h2 { color: #8f4529; margin-top: 36px; }
+a { color: #a34e30; text-underline-offset: 3px; }
+img { max-width: 100%; border-radius: 8px; }
