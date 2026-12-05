@@ -1,37 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap');
 
-body {
-  margin: 0;
-  font-family: "Nunito Sans", system-ui, sans-serif;
-  font-size: 18px;
-  line-height: 1.7;
-  background: #fdf8f1;
-  color: #3d342c;
-}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Source Sans 3", system-ui, sans-serif; font-size: 18px; line-height: 1.7; background: #fcfbf9; color: #4a4a48; }
+h1, h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; color: #1d2524; line-height: 1.2; }
+h1 { font-size: 3rem; margin: 0 0 4px; }
+h2 { font-size: 1.5rem; margin-top: 0; }
+a { color: #17655f; text-underline-offset: 3px; }
 
-h1, h2, h3 { font-family: Lora, Georgia, serif; font-weight: 600; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 36px; padding: 18px 24px; border-bottom: 1px solid #e8e5df; }
+nav a { color: #4a4a48; text-decoration: none; font-size: 1rem; }
+nav a.name { display: none; }
+nav a:hover, nav a.active { color: #17655f; }
+nav a.active { font-weight: 600; }
 
-h1, nav {
-  margin: 0;
-  background: #f3e7d7;
-  padding-left: 5%;
-  padding-right: 5%;
-}
-
-h1 { padding-top: 16px; padding-bottom: 4px; font-size: 1.6rem; color: #3d342c; }
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 28px;
-  padding-bottom: 10px;
-  border-bottom: 3px solid #b8603f;
-}
-
-nav a { color: #6b5a4b; text-decoration: none; font-weight: 600; }
-nav a:hover, nav a.active { color: #b8603f; }
-
-h2, h3, p, ul, ol { margin-left: 5%; margin-right: 5%; }
-h2 { color: #8f4529; margin-top: 36px; }
-a { color: #a34e30; text-underline-offset: 3px; }
-img { max-width: 100%; border-radius: 8px; }
+main { max-width: 920px; margin: 0 auto; padding: 56px 24px; }
+.intro { display: flex; flex-wrap: wrap-reverse; flex-direction: row-reverse; gap: 48px; align-items: flex-start; margin-top: 36px; padding-top: 36px; border-top: 1px solid #e8e5df; }
+.text { flex: 1 1 360px; }
+.photo { width: 260px; max-width: 100%; border-radius: 6px; }
