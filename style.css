@@ -1,47 +1,38 @@
 @import url('https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/fonts.css');
 
+:root {
+  --paper: #f4f2ee;
+  --ink: #33312e;
+  --accent: #55504a;
+  --muted: #8b857d;
+  --line: #dcd8d1;
+}
+
 * { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--paper); }
+body { margin: 0; font-family: "Computer Modern Serif", Georgia, serif; font-size: 19px; line-height: 1.65; color: var(--ink); }
 
-body {
-  margin: 0;
-  font-family: "Computer Modern Serif", Georgia, serif;
-  font-size: 18px;
-  line-height: 1.6;
-  background: #ffffff;
-  color: #222222;
-}
+nav, main { max-width: 760px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+nav { display: flex; flex-wrap: wrap; column-gap: 28px; padding-top: 56px; }
+nav a { color: var(--muted); text-decoration: none; font-variant: small-caps; letter-spacing: 0.08em; padding: 10px 0; }
+nav a.name { flex-basis: 100%; font-variant: normal; font-style: italic; font-size: 3.2rem; letter-spacing: 0; line-height: 1.1; color: var(--accent); }
+nav a:hover, nav a.active { color: var(--ink); }
+nav a.active { border-bottom: 1px solid var(--accent); }
 
-/* top banner, full width */
-nav {
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 32px;
-  padding: 16px 32px;
-  background: #1f3a5f;
-}
+main { padding-top: 40px; padding-bottom: 80px; }
+main::before { content: ""; display: block; border-top: 3px double var(--line); margin-bottom: 36px; }
 
-nav { justify-content: center; }
-nav a { color: #ffffff; text-decoration: none; }
-nav a.name { font-weight: bold; margin-right: 0; }
-nav a.active { text-decoration: underline; text-underline-offset: 6px; }
+h1 { font-size: 2.2rem; font-weight: normal; margin: 4px 0 12px; color: var(--accent); }
+h2 { font-size: 1.35rem; font-weight: normal; font-style: italic; color: var(--accent); margin: 52px 0 16px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.label { font-variant: small-caps; letter-spacing: 0.1em; color: var(--muted); margin: 0; }
+a { color: var(--accent); text-underline-offset: 4px; text-decoration-thickness: 1px; }
 
-/* keep everything except the top banner in a centered column */
-body > *:not(nav) {
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 24px;
-  padding-right: 24px;
-}
-nav + * { margin-top: 40px; }
-a { color: #1f3a5f; }
-.photo { max-width: 240px; margin-top: 16px; }
+.jump { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.jump a { text-decoration: none; border: 1px solid var(--line); padding: 2px 18px; border-radius: 999px; }
+.jump a:hover { background: var(--accent); color: var(--paper); }
 
-.plain { list-style: none; padding-left: 0; }
-/* line up banner with the text column */
-nav {
-  justify-content: flex-start;
-  padding: 16px max(24px, calc((100% - 800px) / 2 + 24px));
-}
-nav a.name { margin-right: 0; }
+.resources { list-style: none; padding-left: 0; }
+.resources li { margin-bottom: 18px; }
+.resources p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+.photo { max-width: 240px; border: 1px solid var(--line); padding: 6px; }
