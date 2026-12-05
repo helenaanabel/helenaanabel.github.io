@@ -3,42 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Helena</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/fonts.css">
+  <title>Resources</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Helena</h1>
   <nav>
-    <a href="index.html" >About</a>
+    <a class="name" href="index.html">Helena</a>
+    <a href="index.html">About</a>
     <a href="education.html">Education</a>
-    <a href="resources.html"class="active">Resources</a>
+    <a class="active" href="resources.html">Resources</a>
   </nav>
 
-  
-  <h2>Resources</h2>
-  <ul>
-A collection of things I have found most impactful.
-<h3>Books</h3>
-<ul style="list-style: none;">
-  <li><a href="https://ia601405.us.archive.org/10/items/HeliganSecretsOfTheLostGardens/NabokovVladimir-PaleFire.pdf"><i> Pale Fire </i></a>: Vladimir Nabokov, 1962</i></li>
-  <li><i>Slouching Towards Bethlehem</i>: Joan Didion, 1968</li>
-  <li><i>The Master and Margarita</i>: Mikhail Bulgakov, 1967</li>
-</ul>
+  <main>
+    <h1>Resources</h1>
+    <p>A collection of things I have found most impactful.</p>
 
-<h3>Essays</h3>
-<ul style="list-style: none;">
-  <li><a href="https://web.mit.edu/allanmc/www/freud1.pdf">"The Uncanny"</a>: a 1919 essay by Sigmund Freud</li>
-<li><a href="https://resources.finalsite.net/images/v1621713246/smsdorg/saf9l0dk7gumenx007ze/SeniorIBEng--BORGESTheThousandandOneNights.pdf">"The Thousand and One Nights"</a>: a 1977 (pub. 1980) lecture/essay by Argentinain writer Jorge Luis Borges</li>
-</ul>
-  
-  <h3>Movies</h3>
-<ul style="list-style: none;">
-  <li><a href="https://www.imdb.com/title/tt5776858/"><i> Phantom Thread</i></a> 2017, dir. Paul Thomas Anderson</i></li>
-  <li><a href="https://www.imdb.com/title/tt0071315/?ref_=fn_t_1&_ssoLoop=1&newac=true"><i> Chinatown</i></a> 1974, dir. Roman Polanski</i></li>
-  <li>Another movie</li>
-</ul>
+    <div class="jump">
+      <a href="#books">Books</a>
+      <a href="#essays">Essays</a>
+      <a href="#movies">Movies</a>
+    </div>
 
-</ul>
+    <h2 id="books">Books</h2>
+    <ul class="resources">
+      <li><i>Pale Fire</i><p>Vladimir Nabokov, 1962</p></li>
+      <li><i>Slouching Towards Bethlehem</i><p>Joan Didion, 1968</p></li>
+      <li><i>The Master and Margarita</i><p>Mikhail Bulgakov, 1967</p></li>
+    </ul>
+
+    <h2 id="essays">Essays</h2>
+    <ul class="resources">
+      <li><a href="https://web.mit.edu/allanmc/www/freud1.pdf">The Uncanny</a><p>Sigmund Freud, 1919</p></li>
+      <li><a href="https://resources.finalsite.net/images/v1621713246/smsdorg/saf9l0dk7gumenx007ze/SeniorIBEng--BORGESTheThousandandOneNights.pdf">The Thousand and One Nights</a><p>Jorge Luis Borges, lecture given 1977, published 1980</p></li>
+    </ul>
+
+    <h2 id="movies">Movies</h2>
+    <ul class="resources">
+      <li><a href="https://www.imdb.com/title/tt5776858/"><i>Phantom Thread</i></a><p>Dir. Paul Thomas Anderson, 2017</p></li>
+      <li><a href="https://www.imdb.com/title/tt0071315/"><i>Chinatown</i></a><p>Dir. Roman Polanski, 1974</p></li>
+    </ul>
+  </main>
 </body>
 </html>
